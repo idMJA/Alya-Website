@@ -1,0 +1,332 @@
+[
+	{
+		"name": "/about",
+		"prefix": "a!about",
+		"description": "Show information about me",
+		"category": "info"
+	},
+	{
+		"name": "/autoplay",
+		"prefix": "a!autoplay",
+		"description": "Toggle the autoplay feature",
+		"category": "music"
+	},
+	{
+		"name": "/ban",
+		"prefix": "a!ban",
+		"description": "Ban a member from this server",
+		"category": "moderation"
+	},
+	{
+		"name": "/botinfo",
+		"prefix": "a!botinfo",
+		"description": "Get public information about the bot",
+		"category": "utils"
+	},
+	{
+		"name": "/chatbot",
+		"prefix": "a!chatbot",
+		"description": "Configure chatbot settings",
+		"category": "config"
+	},
+	{
+		"name": "/clearqueue",
+		"prefix": "a!clearqueue",
+		"description": "Clear the current music queue",
+		"category": "utils"
+	},
+	{
+		"name": "/dig",
+		"prefix": "a!dig",
+		"description": "Perform a DNS over Discord lookup",
+		"category": "utils"
+	},
+	{
+		"name": "/emoji",
+		"prefix": "a!emoji",
+		"description": "Manage custom emojis in this server",
+		"category": "moderation"
+	},
+	{
+		"name": "/fake-tweet",
+		"prefix": "a!fake-tweet",
+		"description": "Make users tweet something",
+		"category": "fun"
+	},
+	{
+		"name": "/forward",
+		"prefix": "a!forward",
+		"description": "Forward the current track by 10 seconds",
+		"category": "music"
+	},
+	{
+		"name": "/globalchat",
+		"prefix": "a!globalchat",
+		"description": "Configure global chat settings",
+		"category": "config"
+	},
+	{
+		"name": "/grab",
+		"prefix": "a!grab",
+		"description": "Grab the currently playing song and send it to your DMs",
+		"category": "music"
+	},
+	{
+		"name": "/hack",
+		"prefix": "a!hack",
+		"description": "Hack the mentioned user",
+		"category": "fun"
+	},
+	{
+		"name": "/help",
+		"prefix": "a!help",
+		"description": "Get information on our bot commands and features",
+		"category": "info"
+	},
+	{
+		"name": "/how",
+		"prefix": "a!how",
+		"description": "Calculates how much of specified topic you are",
+		"category": "fun"
+	},
+	{
+		"name": "/iq",
+		"prefix": "a!iq",
+		"description": "Generates and provides the user's IQ",
+		"category": "fun"
+	},
+	{
+		"name": "/join",
+		"prefix": "a!join",
+		"description": "Make the bot join your voice channel",
+		"category": "music"
+	},
+	{
+		"name": "/kick",
+		"prefix": "a!kick",
+		"description": "Kick a member from this server",
+		"category": "moderation"
+	},
+	{
+		"name": "/leave",
+		"prefix": "a!leave",
+		"description": "Make the bot leave the voice channel",
+		"category": "music"
+	},
+	{
+		"name": "/lock",
+		"prefix": "a!lock",
+		"description": "Lock current channel (deny @everyone SendMessages)",
+		"category": "moderation"
+	},
+	{
+		"name": "/loop",
+		"prefix": "a!loop",
+		"description": "Toggle the loop mode",
+		"category": "music"
+	},
+	{
+		"name": "/lyrics",
+		"prefix": "a!lyrics",
+		"description": "Search for lyrics of a song",
+		"category": "music"
+	},
+	{
+		"name": "/minigame",
+		"prefix": "a!minigame",
+		"description": "Play some minigames!",
+		"category": "fun"
+	},
+	{
+		"name": "/move",
+		"prefix": "a!move",
+		"description": "Move the player to a different voice channel",
+		"category": "music"
+	},
+	{
+		"name": "/multi-dig",
+		"prefix": "a!multi-dig",
+		"description": "Perform a DNS over Discord lookup with multiple record types",
+		"category": "utils"
+	},
+	{
+		"name": "/nick",
+		"prefix": "a!nick",
+		"description": "Change or reset a member nickname",
+		"category": "moderation"
+	},
+	{
+		"name": "/nodes",
+		"prefix": "a!nodes",
+		"description": "Check music nodes status",
+		"category": "info"
+	},
+	{
+		"name": "/nowplaying",
+		"prefix": "a!nowplaying",
+		"description": "Get the current playing song",
+		"category": "music"
+	},
+	{
+		"name": "/pause",
+		"prefix": "a!pause",
+		"description": "Pause the current track",
+		"category": "music"
+	},
+	{
+		"name": "/ping",
+		"prefix": "a!ping",
+		"description": "Check the bot's latency and API response time",
+		"category": "info"
+	},
+	{
+		"name": "/play",
+		"prefix": "a!play",
+		"description": "Play a song or playlist",
+		"category": "music"
+	},
+	{
+		"name": "/prefix",
+		"prefix": "a!prefix",
+		"description": "Set the prefix for this server",
+		"category": "config"
+	},
+	{
+		"name": "/previous",
+		"prefix": "a!previous",
+		"description": "Play the previous track in the queue",
+		"category": "music"
+	},
+	{
+		"name": "/queue",
+		"prefix": "a!queue",
+		"description": "Shows the current music queue",
+		"category": "music"
+	},
+	{
+		"name": "/replay",
+		"prefix": "a!replay",
+		"description": "Replay the current track from the beginning",
+		"category": "music"
+	},
+	{
+		"name": "/resume",
+		"prefix": "a!resume",
+		"description": "Resume the paused track",
+		"category": "music"
+	},
+	{
+		"name": "/rewind",
+		"prefix": "a!rewind",
+		"description": "Rewind the current track by 10 seconds",
+		"category": "music"
+	},
+	{
+		"name": "/seek",
+		"prefix": "a!seek",
+		"description": "Seek the current track",
+		"category": "music"
+	},
+	{
+		"name": "/serverinfo",
+		"prefix": "a!serverinfo",
+		"description": "Get public information about the current server",
+		"category": "utils"
+	},
+	{
+		"name": "/setlocale",
+		"prefix": "a!setlocale",
+		"description": "Change your server languages",
+		"category": "config"
+	},
+	{
+		"name": "/ship",
+		"prefix": "a!ship",
+		"description": "Shows the probability of two users being lovers!",
+		"category": "fun"
+	},
+	{
+		"name": "/shuffle",
+		"prefix": "a!shuffle",
+		"description": "Shuffle the queue",
+		"category": "music"
+	},
+	{
+		"name": "/skip",
+		"prefix": "a!skip",
+		"description": "Skip the current track",
+		"category": "music"
+	},
+	{
+		"name": "/slowmode",
+		"prefix": "a!slowmode",
+		"description": "Set slowmode in current channel",
+		"category": "moderation"
+	},
+	{
+		"name": "/softban",
+		"prefix": "a!softban",
+		"description": "Softban a member (ban + unban, removes recent messages)",
+		"category": "moderation"
+	},
+	{
+		"name": "/sticker",
+		"prefix": "a!sticker",
+		"description": "Manage custom stickers in this server",
+		"category": "moderation"
+	},
+	{
+		"name": "/stop",
+		"prefix": "a!stop",
+		"description": "Stop the player",
+		"category": "music"
+	},
+	{
+		"name": "/timeout",
+		"prefix": "a!timeout",
+		"description": "Timeout or un-timeout a member",
+		"category": "moderation"
+	},
+	{
+		"name": "/unban",
+		"prefix": "a!unban",
+		"description": "Unban a user from this server",
+		"category": "moderation"
+	},
+	{
+		"name": "/unlock",
+		"prefix": "a!unlock",
+		"description": "Unlock current channel (allow @everyone SendMessages)",
+		"category": "moderation"
+	},
+	{
+		"name": "/userinfo",
+		"prefix": "a!userinfo",
+		"description": "Get public information about a user",
+		"category": "utils"
+	},
+	{
+		"name": "/volume",
+		"prefix": "a!volume",
+		"description": "Adjust the player volume",
+		"category": "music"
+	},
+	{
+		"name": "/waifu",
+		"prefix": "a!waifu",
+		"description": "Generates and displays a random anime-style female character image",
+		"category": "fun"
+	},
+	{
+		"name": "/welcomer",
+		"prefix": "a!welcomer",
+		"description": "Configure welcoming and departure messages",
+		"category": "config"
+	},
+	{
+		"name": "/whois",
+		"prefix": "a!whois",
+		"description": "Perform a WHOIS lookup for a domain, IP or ASN",
+		"category": "utils"
+	}
+]

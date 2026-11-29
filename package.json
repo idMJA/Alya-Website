@@ -1,0 +1,43 @@
+{
+	"name": "alya-web",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --turbopack",
+		"build": "next build",
+		"start": "next start",
+		"lint": "next lint",
+		"format": "biome format --write ./src",
+		"sync:commands": "bun run scripts/sync-commands.ts"
+	},
+	"dependencies": {
+		"@radix-ui/react-avatar": "^1.3.1",
+		"@radix-ui/react-separator": "^1.2.0",
+		"@radix-ui/react-slot": "^1.5.0",
+		"class-variance-authority": "^0.7.1",
+		"clsx": "^2.1.1",
+		"lucide-react": "^1.84.0",
+		"motion": "^14.14.0",
+		"next": "16.4.6",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
+		"tailwind-merge": "^3.7.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"@eslint/eslintrc": "^3.3.7",
+		"@tailwindcss/postcss": "^4.3.5",
+		"@types/node": "^26.6.11",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"eslint": "^10.16.0",
+		"eslint-config-next": "16.4.6",
+		"tailwindcss": "^4.3.5",
+		"tw-animate-css": "^1.4.0",
+		"typescript": "^7.0.2"
+	},
+	"trustedDependencies": [
+		"@tailwindcss/oxide",
+		"unrs-resolver"
+	]
+}

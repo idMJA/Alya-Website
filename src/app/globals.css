@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme inline {
+	--color-void: #090b11;
+	--color-surface: #11141d;
+	--color-raised: #171b26;
+	--color-line: #262b38;
+	--color-ink: #eef1f8;
+	--color-secondary: #a6adbd;
+	--color-muted: #7b8394;
+	--color-accent: #f287b7;
+	--color-accent-strong: #f7a9cb;
+	--color-accent-ink: #2a0719;
+	--color-blurple: #8894ff;
+	--color-live: #5fd39a;
+	--font-display: var(--font-jakarta);
+	--font-mono: var(--font-fira);
+	--radius-panel: 18px;
+}
+
+:root {
+	color-scheme: dark;
+	--background: #090b11;
+	--foreground: #eef1f8;
+}
+
+* {
+	border-color: var(--color-line);
+	outline-color: color-mix(in oklab, var(--color-accent) 55%, transparent);
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 6rem;
+}
+
+body {
+	background:
+		radial-gradient(
+			70rem 40rem at 78% -12%,
+			color-mix(in oklab, var(--color-accent) 7%, transparent),
+			transparent 65%
+		), var(--background);
+	color: var(--foreground);
+	font-family: var(--font-display), sans-serif;
+	caret-color: var(--color-accent);
+	-webkit-font-smoothing: antialiased;
+}
+
+::selection {
+	background: color-mix(in oklab, var(--color-accent) 40%, transparent);
+	color: var(--color-ink);
+}
+
+:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+	width: 10px;
+	height: 10px;
+}
+::-webkit-scrollbar-track {
+	background: var(--color-void);
+}
+::-webkit-scrollbar-thumb {
+	background: color-mix(
+		in oklab,
+		var(--color-line) 85%,
+		var(--color-secondary)
+	);
+	border-radius: 999px;
+	border: 3px solid var(--color-void);
+}
+
+a {
+	text-underline-offset: 0.25em;
+}
+
+.tabular {
+	font-variant-numeric: tabular-nums;
+}
+
+@keyframes marquee-left {
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+@keyframes marquee-right {
+	from {
+		transform: translateX(-50%);
+	}
+	to {
+		transform: translateX(0);
+	}
+}
+
+.animate-marquee-left {
+	animation: marquee-left 36s linear infinite;
+}
+
+.animate-marquee-right {
+	animation: marquee-right 40s linear infinite;
+}
+
+.marquee-row:hover .animate-marquee-left,
+.marquee-row:hover .animate-marquee-right {
+	animation-play-state: paused;
+}
+
+.marquee-fade {
+	mask-image: linear-gradient(
+		to right,
+		transparent,
+		black 10%,
+		black 90%,
+		transparent
+	);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
